@@ -70,6 +70,8 @@ display_title: false
 
 ## <span class="text-info">Honors and Awards</span>
 
+- **[Qualcomm Innovation Fellowship Korea 2026](https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-south-korea) – Finalist** (2026)
+  - Selected papers: _Preference-Aligned LoRA Merging: Preserving Subspace Coverage and Addressing Directional Anisotropy_ and _Label-Free Cross-Task LoRA Merging with Null-Space Compression_
 - **[Qualcomm Innovation Fellowship Korea 2025](https://www.qualcomm.com/research/university-relations/innovation-fellowship/2025-south-korea) – Finalist** (2025)
   - Selected paper: _Interaction-Merged Motion Planning: Effectively Leveraging Diverse Motion Datasets for Robust Planning_
 

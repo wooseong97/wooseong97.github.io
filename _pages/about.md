@@ -66,4 +66,5 @@ Feel free to explore my publications, and reach out if you'd like to collaborate
 
 ## <span class="text-info">Honors and Awards</span>
 
+- **[Qualcomm Innovation Fellowship Korea 2026](https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-south-korea)**, Finalist — Preference-Aligned LoRA Merging and Label-Free Cross-Task LoRA Merging (CVPR 2026)
 - **[Qualcomm Innovation Fellowship Korea 2025](https://www.qualcomm.com/research/university-relations/innovation-fellowship/2025-south-korea)**, Finalist — Interaction-Merged Motion Planning (ICCV 2025 Highlight)
